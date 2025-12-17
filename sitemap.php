@@ -1,0 +1,66 @@
+<?php header("Content-Type: application/xml; charset=utf-8");
+$domain = isset($_SERVER["HTTPS"]) && $_SERVER["HTTPS"] === "on" ? "https" : "http";
+$domain .= "://".$_SERVER["HTTP_HOST"];
+echo str_replace("##SITE_DOMAIN##", $domain, '<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url>
+<loc>##SITE_DOMAIN##/blog/2024-economic-outlook.html</loc>
+<lastmod>2025-12-17T13:50:53+00:00</lastmod>
+<priority>0.90</priority>
+</url>
+<url>
+<loc>##SITE_DOMAIN##/blog/achieving-financial-independence.html</loc>
+<lastmod>2025-12-17T13:50:53+00:00</lastmod>
+<priority>0.90</priority>
+</url>
+<url>
+<loc>##SITE_DOMAIN##/blog</loc>
+<lastmod>2025-12-17T13:50:53+00:00</lastmod>
+<priority>1.00</priority>
+</url>
+<url>
+<loc>##SITE_DOMAIN##/blog/understanding-market-volatility.html</loc>
+<lastmod>2025-12-17T13:50:53+00:00</lastmod>
+<priority>0.90</priority>
+</url>
+<url>
+<loc>/</loc>
+<lastmod>2025-12-17T13:50:53+00:00</lastmod>
+<priority>1.00</priority>
+</url>
+<url>
+<loc>##SITE_DOMAIN##/investment-planning-strategies.html</loc>
+<lastmod>2025-12-17T13:50:53+00:00</lastmod>
+<priority>0.90</priority>
+</url>
+<url>
+<loc>##SITE_DOMAIN##/privacy-policy.html</loc>
+<lastmod>2025-12-17T13:50:53+00:00</lastmod>
+<priority>0.90</priority>
+</url>
+<url>
+<loc>##SITE_DOMAIN##/retirement-planning-services.html</loc>
+<lastmod>2025-12-17T13:50:53+00:00</lastmod>
+<priority>0.90</priority>
+</url>
+<url>
+<loc>##SITE_DOMAIN##/risk-management-strategies.html</loc>
+<lastmod>2025-12-17T13:50:53+00:00</lastmod>
+<priority>0.90</priority>
+</url>
+<url>
+<loc>##SITE_DOMAIN##/sign-in.html</loc>
+<lastmod>2025-12-17T13:50:53+00:00</lastmod>
+<priority>0.90</priority>
+</url>
+<url>
+<loc>##SITE_DOMAIN##/sign-up.html</loc>
+<lastmod>2025-12-17T13:50:53+00:00</lastmod>
+<priority>0.90</priority>
+</url>
+<url>
+<loc>##SITE_DOMAIN##/tax-optimization-methods.html</loc>
+<lastmod>2025-12-17T13:50:53+00:00</lastmod>
+<priority>0.90</priority>
+</url>
+</urlset>');

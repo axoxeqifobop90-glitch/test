@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Sign Up</title>
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <meta name="description" content="Sign Up">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body dir="ltr">
+    <header class="header-wrapper">
+      <nav class="light-theme-navbar navbar navbar-expand-lg transparent">
+        <div class="horizontal-flex-container container">
+          <div class="full-width-container navbar-brand"> <a href="index.html" class="center-aligned-flex">
+              <div class="small-margin-right"> <img loading="lazy" src="images/eceff151.png" class="small-avatar" alt=""> </div> <span class="responsive-title hidden">Lighthouse Advisory Services</span>
+            </a> </div>
+          <div class="navbar-collapse offcanvas offcanvas-nav offcanvas-start" id="offcanvas">
+            <div class="mobile-menu-header offcanvas-header"> <button type="button" class="close-button-style" onclick="document.getElementById('offcanvas').classList.remove('show')"> <span class="visually-hidden">Close</span> <svg class="icon-dimensions" xmlns="http://www.w3.org/2000/svg" fill="none" viewbox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                </svg> </button> </div>
+            <div class="sidebar-content offcanvas-body">
+              <ul class="navbar-nav">
+                <li class="nav-item"> <a class="nav-link" href="index.html">Home</a> </li>
+                <li class="nav-item"> <a class="nav-link" href="index.html#about">About Us</a> </li>
+                <li class="nav-item"> <a class="nav-link" href="blog/index.html">Blog</a> </li>
+                <li class="nav-item"> <a class="nav-link" href="index.html#contact">Contact</a> </li>
+              </ul>
+            </div>
+          </div>
+          <div class="auto-margin-full-flex navbar-other">
+            <ul class="auto-align-items navbar-nav">
+              <li class="mobile-only nav-item"> <button class="hamburger" onclick="document.getElementById('offcanvas').classList.add('show')"> <span></span> </button> </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <section class="background-light-green">
+      <div class="section-padding-center container">
+        <div class="flexible-row">
+          <div class="responsive-column">
+            <h1 class="responsive-title-text">Sign Up</h1>
+            <div class="subtitle-text-style"> Create a new account to take advantage of personalized services. Sign up to save your preferences, access exclusive content, and enjoy a tailored user experience. Please fill out the registration form to join our community and start your journey with us today. </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="white-background">
+      <div class="bottom-padding-section container">
+        <div class="flexible-row">
+          <div class="form-container-center">
+            <div class="card">
+              <div class="custom-padding-center card-body">
+                <form class="align-text-left">
+                  <div class="custom-margin-bottom form-floating"> <input required="" type="text" class="form-input-standard form-control" placeholder="John Doe"> <label class="form-label-style">Enter your full name</label> </div>
+                  <div class="custom-margin-bottom form-floating"> <input required="" type="email" class="form-input-standard form-control" placeholder="example@email.com"> <label class="form-label-style">Enter your email address</label> </div>
+                  <div class="custom-margin-bottom form-floating"> <input required="" type="password" class="form-input-standard form-control" placeholder="********"> <label class="form-label-style">Enter your password</label> </div>
+                  <div class="custom-margin-bottom form-floating"> <input required="" type="password" class="form-input-standard form-control" placeholder="Confirm your password"> <label class="form-label-style">Confirm your password</label> </div> <button type="submit" class="button-style-green btn btn-primary">Sign Up</button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer class="full-width-container">
+      <div class="responsive-wrapper">
+        <div class="section-padding-large">
+          <div class="vertical-spacing-medium">
+            <h3 class="headline-bold-uppercase">Excellence in Financial Advisory</h3>
+            <p class="muted-paragraph-text">Choose Lighthouse Advisory Services for unparalleled financial consulting. Our seasoned experts guide your financial journey, ensuring precision and growth.</p>
+          </div>
+        </div>
+        <div class="top-border-divider">
+          <div class="responsive-flex-layout">
+            <div class="secondary-text-layout">© 2025 Lighthouse Advisory Services. All rights reserved.</div>
+            <div class="contact-info-wrapper"> <span>411 Finance Blvd, Suite 195, Capital City, 41194</span> <span class="inline-delimiter-spacing hidden">|</span> <span>+1 (568) 096-2746</span> </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <div id="privacy_popup" class="popup-container">
+      <div class="header-text">Privacy Policy Update</div>
+      <p class="content-spacing"> We have updated our privacy policy to enhance your data security. Please take a moment to review these changes to understand how they affect you. <a class="link-highlight" href="privacy-policy.html">Read our new Privacy Policy</a> </p>
+      <div class="button-container"> <button onclick="document.getElementById('privacy_popup').style.display = 'none'" class="accept-button"> Accept </button> <button onclick="document.getElementById('privacy_popup').style.display = 'none'" class="decline-button"> Decline </button> </div>
+    </div>
+  </body>
+</html>
